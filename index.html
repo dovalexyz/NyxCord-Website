@@ -1,0 +1,101 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>NyxCord — Um Discord com a sua cara</title>
+<meta name="description" content="NyxCord: cliente Discord nativo escrito em Rust, personalizável de verdade. Temas, layouts, Music Workspace e muito mais.">
+<link rel="icon" type="image/png" href="assets/logo.png">
+<link rel="stylesheet" href="style.css?v=pro6">
+<script>document.documentElement.classList.add("js-anim")</script>
+</head>
+<body>
+<header class="topo">
+  <a class="marca" href="#inicio"><img src="assets/logo.png" alt=""><span>NyxCord</span><span class="marca-tag" data-i18n="tag">cliente Discord</span></a>
+  <nav aria-label="Principal">
+    <a href="#inicio" data-i18n="nav_inicio">Início</a><a href="#funcoes" data-i18n="nav_funcoes">Funções</a><a href="#download" data-i18n="nav_download">Download</a><a href="#servidor" data-i18n="nav_servidor">Servidor</a><a href="#hub" data-i18n="nav_hub">Hub</a>
+  </nav>
+  <label class="idioma-wrap"><span data-i18n="idioma">Idioma</span><select id="seletor-idioma" aria-label="Idioma"></select></label>
+  <a class="link-seta" href="https://github.com/dovalexyz/NyxCord" target="_blank" rel="noopener"><span data-i18n="acessar">Acessar</span> <span>→</span></a>
+</header>
+<main>
+  <section id="inicio" class="hero">
+    <div class="hero-texto">
+      <p class="rotulo" data-i18n="rotulo_hero">NyxCord · Windows · Gratuito · Rust</p>
+      <h1 data-i18n-html="titulo_hero">Um Discord<br>com a <em>sua cara.</em></h1>
+      <p class="hero-sub" data-i18n="sub_hero">Cliente Discord nativo escrito em Rust. Leve, rápido e personalizável até o último canto — temas, layouts, guias e música, numa interface que não parece com nenhuma outra.</p>
+      <div class="hero-botoes">
+        <a class="link-seta" href="#download"><span data-i18n="baixar">Baixar o NyxCord</span> <span>→</span></a>
+        <a class="link-seta" href="#funcoes"><span data-i18n="ver_funcoes">Ver as funções</span> <span>→</span></a>
+      </div>
+    </div>
+    <figure class="hero-figura">
+      <img class="hero-logo" src="assets/logo.png" alt="Lua crescente roxa do NyxCord">
+      <figcaption><span>fig. 01</span> <span data-i18n="fig_legenda">A lua do NyxCord</span></figcaption>
+    </figure>
+    <dl class="hero-dados">
+      <div><dt data-i18n="d_desempenho">Desempenho</dt><dd data-i18n="d_leve">Nativo e leve</dd></div>
+      <div><dt data-i18n="d_idiomas">Idiomas</dt><dd data-i18n="d_32">32 idiomas</dd></div>
+      <div><dt data-i18n="d_preco">Preço</dt><dd data-i18n="d_gratis">Gratuito</dd></div>
+      <div><dt data-i18n="d_plataforma">Plataforma</dt><dd>Windows</dd></div>
+      <div><dt data-i18n="d_base">Base</dt><dd>Rust</dd></div>
+    </dl>
+  </section>
+
+  <section id="funcoes" class="secao">
+    <div class="secao-cabeca">
+      <p class="rotulo" data-i18n="rot_funcoes">01 — Funções</p>
+      <h2 data-i18n="tit_funcoes">Feito pra deixar o Discord do seu jeito.</h2>
+      <p class="secao-sub" data-i18n="sub_funcoes">Sem pesar no PC. Oito frentes, um objetivo: o app se molda a você, não o contrário.</p>
+    </div>
+    <div class="grade">
+      <article class="card"><span class="num">01</span><h3 data-i18n="f1t">Interface própria</h3><p data-i18n="f1p">Ilhas de vidro, cantos arredondados, dock de guias flutuante e servidores em cápsula no topo. Nada com cara de Discord original.</p></article>
+      <article class="card"><span class="num">02</span><h3 data-i18n="f2t">Temas de verdade</h3><p data-i18n="f2p">Tema personalizado com cor e gradiente, imagem de fundo, blur, neon regulável e salvamento de aparência em arquivo.</p></article>
+      <article class="card"><span class="num">03</span><h3 data-i18n="f3t">Mover layouts</h3><p data-i18n="f3p">Arraste as peças da interface pra onde quiser, salve o layout em arquivo e carregue quando bem entender.</p></article>
+      <article class="card"><span class="num">04</span><h3 data-i18n="f4t">Music Workspace</h3><p data-i18n="f4p">YouTube dentro do próprio app: busca, playlists, inscrições, comentários, mini-player e modo só áudio pra ficar leve.</p></article>
+      <article class="card"><span class="num">05</span><h3 data-i18n="f5t">Guias estilo navegador</h3><p data-i18n="f5p">Abra vários canais e conversas em guias, troque rápido e não perca onde você estava.</p></article>
+      <article class="card"><span class="num">06</span><h3 data-i18n="f6t">Rich Presence personalizado</h3><p data-i18n="f6p">Monte sua atividade do seu jeito: nome, detalhes, imagens, botões e tempo, com preview ao vivo.</p></article>
+      <article class="card"><span class="num">07</span><h3 data-i18n="f7t">Troca rápida de conta</h3><p data-i18n="f7p">Alterne entre suas contas sem sair do app e receba notificações das outras enquanto usa a principal.</p></article>
+      <article class="card"><span class="num">08</span><h3 data-i18n="f8t">Leve parado</h3><p data-i18n="f8p">Animação em tudo quando você usa, consumo perto de zero quando está parado. Feito pra PC modesto também.</p></article>
+    </div>
+  </section>
+
+  <section id="download" class="secao">
+    <div class="painel painel-download">
+      <div>
+        <p class="rotulo" data-i18n="rot_download">02 — Download</p>
+        <h2 data-i18n="tit_download">Baixe pelo GitHub.</h2>
+        <p data-i18n="p_download">O NyxCord é gratuito e o código fica no GitHub. Baixe por lá, acompanhe as novidades e, se curtir, deixa uma estrela.</p>
+        <p class="nota" data-i18n="nota_download">Projeto gratuito, sem venda dentro do app. Comprar Nitro é sempre no site oficial do Discord.</p>
+      </div>
+      <a class="link-seta" href="https://github.com/dovalexyz/NyxCord" target="_blank" rel="noopener"><span data-i18n="acessar">Acessar</span> <span>→</span></a>
+    </div>
+  </section>
+
+  <section id="servidor" class="secao">
+    <div class="painel">
+      <p class="rotulo" data-i18n="rot_comunidade">03 — Comunidade</p>
+      <h2 data-i18n="tit_servidor">Servidor no Discord</h2>
+      <p data-i18n="p_servidor">Tem um servidor oficial do NyxCord pra ideias de funções, temas, ajuda e bugs. Entra lá e participa da comunidade.</p>
+      <a class="link-seta" href="https://discord.gg/cRHD6FtTdC" target="_blank" rel="noopener"><span data-i18n="acessar">Acessar</span> <span>→</span></a>
+    </div>
+  </section>
+
+  <section id="hub" class="secao">
+    <div class="painel">
+      <p class="rotulo" data-i18n="rot_criador">04 — Criador</p>
+      <h2 data-i18n="tit_hub">Hub do DoVale</h2>
+      <p data-i18n="p_hub">Conheça os outros projetos do criador do NyxCord no site pessoal dele.</p>
+      <a class="link-seta" href="https://dovalexyz.github.io/DoValeHub/" target="_blank" rel="noopener"><span data-i18n="acessar">Acessar</span> <span>→</span></a>
+    </div>
+  </section>
+</main>
+<footer>
+  <div class="rodape-marca"><img src="assets/logo.png" alt=""><strong>NyxCord</strong></div>
+  <p data-i18n="feito_por">Feito por DoVale.</p>
+  <p class="nota" data-i18n="nota_rodape">Cliente não oficial, sem afiliação com o Discord Inc. Use por sua conta e risco.</p>
+</footer>
+<script src="i18n.js?v=1"></script>
+<script src="script.js?v=pro5"></script>
+</body>
+</html>
