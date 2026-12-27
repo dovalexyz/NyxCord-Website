@@ -172,3 +172,5 @@ img{max-width:100%;height:auto}
 .idioma-wrap select{background:#141418;color:#f2f2f5;border:1px solid #2a2a32;border-radius:8px;padding:6px 8px;font:inherit;font-size:13px;cursor:pointer;max-width:170px}
 .idioma-wrap select:focus{outline:2px solid #5B00FF;outline-offset:1px}
 @media(max-width:860px){.idioma-wrap span{display:none}.idioma-wrap select{max-width:130px}}
+
+.download-botoes{display:flex;flex-direction:column;gap:14px;align-items:flex-start}
