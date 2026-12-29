@@ -182,3 +182,17 @@ img{max-width:100%;height:auto}
 .previa figcaption{padding:14px 6px 4px;font-weight:700;color:#f2f2f5}
 .previa-sobre{max-width:860px;width:100%;justify-self:center}
 @media(max-width:560px){.previa{padding:8px;border-radius:14px}.previa img{border-radius:10px}}
+
+/* seletor de idioma: lista escura legível */
+:root{color-scheme:dark}
+.idioma-wrap select option{background:#141418;color:#f2f2f5}
+
+/* lightbox das prévias */
+.previa img{cursor:zoom-in}
+.lightbox{position:fixed;inset:0;z-index:200;display:flex;align-items:center;justify-content:center;background:rgba(5,2,14,.92);backdrop-filter:blur(8px);padding:24px}
+.lightbox[hidden]{display:none}
+.lightbox-figura{margin:0;max-width:min(1400px,96vw);max-height:94vh;display:flex;flex-direction:column;gap:12px}
+.lightbox-figura img{max-width:100%;max-height:calc(94vh - 60px);width:auto;height:auto;object-fit:contain;border-radius:16px;border:1px solid rgba(139,61,255,.55);box-shadow:0 24px 80px rgba(91,0,255,.45);margin:0 auto}
+.lightbox-figura figcaption{text-align:center;color:#f2f2f5;font-weight:600;font-size:15px}
+.lightbox-fechar{position:absolute;top:18px;right:18px;width:44px;height:44px;border-radius:50%;border:1px solid rgba(139,61,255,.6);background:rgba(20,8,40,.9);color:#fff;font-size:18px;cursor:pointer}
+.lightbox-fechar:hover{background:#5B00FF}
