@@ -195,3 +195,11 @@ img{max-width:100%;height:auto}
 .lightbox-figura figcaption{text-align:center;color:#f2f2f5;font-weight:600;font-size:15px}
 .lightbox-fechar{position:absolute;top:18px;right:18px;width:44px;height:44px;border-radius:50%;border:1px solid rgba(139,61,255,.6);background:rgba(20,8,40,.9);color:#fff;font-size:18px;cursor:pointer}
 .lightbox-fechar:hover{background:#5B00FF}
+/* scrollbar: fundo e setas pretos, thumb roxo do NyxCord */
+html{scrollbar-color:var(--roxo) #000}
+::-webkit-scrollbar{width:14px;height:14px;background:#000}
+::-webkit-scrollbar-track,::-webkit-scrollbar-track-piece,::-webkit-scrollbar-corner{background:#000}
+::-webkit-scrollbar-thumb{background:var(--roxo);border:3px solid #000;border-radius:999px}
+::-webkit-scrollbar-thumb:hover{background:var(--roxo-claro)}
+::-webkit-scrollbar-button{background:#000;color:#000}
+::-webkit-scrollbar-button:vertical:decrement,::-webkit-scrollbar-button:vertical:increment,::-webkit-scrollbar-button:horizontal:decrement,::-webkit-scrollbar-button:horizontal:increment{background:#000}
