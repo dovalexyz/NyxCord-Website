@@ -195,9 +195,3 @@ img{max-width:100%;height:auto}
 .lightbox-figura figcaption{text-align:center;color:#f2f2f5;font-weight:600;font-size:15px}
 .lightbox-fechar{position:absolute;top:18px;right:18px;width:44px;height:44px;border-radius:50%;border:1px solid rgba(139,61,255,.6);background:rgba(20,8,40,.9);color:#fff;font-size:18px;cursor:pointer}
 .lightbox-fechar:hover{background:#5B00FF}
-
-/* aviso temporário: downloads desativados */
-.aviso-download{width:calc(100% - 48px);max-width:var(--largura);margin:24px auto 0;padding:20px 24px;border:2px solid #ffb020;border-radius:12px;background:#2a1d00}
-.aviso-download strong{display:block;font-size:20px;line-height:1.3;color:#ffcf5c;margin-bottom:6px}
-.aviso-download p{color:#ffe1a8}
-.link-seta.desativado{opacity:.55;cursor:not-allowed}

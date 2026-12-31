@@ -6,19 +6,18 @@
 <title>NyxCord — Um Discord com a sua cara</title>
 <meta name="description" content="NyxCord: cliente Discord nativo escrito em Rust, personalizável de verdade. Temas, layouts, atualização automática e muito mais.">
 <link rel="icon" type="image/png" href="assets/logo.png?v=carinha-transparente">
-<link rel="stylesheet" href="style.css?v=aviso1">
+<link rel="stylesheet" href="style.css?v=0121fix">
 <script>document.documentElement.classList.add("js-anim")</script>
 </head>
 <body>
 <header class="topo">
   <a class="marca" href="#inicio"><img src="assets/logo.png?v=carinha-transparente" alt=""><span>NyxCord</span><span class="marca-tag" data-i18n="tag">cliente Discord</span></a>
   <nav aria-label="Principal">
-    <a href="#inicio" data-i18n="nav_inicio">Início</a><a href="#previas" data-i18n="nav_previas">Prévias</a><a href="#funcoes" data-i18n="nav_funcoes">Funções</a><a href="#aviso-download" data-i18n="nav_download">Download</a><a href="#servidor" data-i18n="nav_servidor">Discord</a>
+    <a href="#inicio" data-i18n="nav_inicio">Início</a><a href="#previas" data-i18n="nav_previas">Prévias</a><a href="#funcoes" data-i18n="nav_funcoes">Funções</a><a href="#download" data-i18n="nav_download">Download</a><a href="#servidor" data-i18n="nav_servidor">Discord</a>
   </nav>
   <label class="idioma-wrap"><span data-i18n="idioma">Idioma</span><select id="seletor-idioma" aria-label="Idioma"></select></label>
-  <a class="link-seta desativado" href="#aviso-download" aria-disabled="true"><span data-i18n="baixar">Downloads indisponíveis</span> <span>!</span></a>
+  <a class="link-seta" href="https://github.com/dovalexyz/NyxCord/releases/latest/download/NyxCord-Setup.exe"><span data-i18n="baixar">Baixar o NyxCord</span> <span>↓</span></a>
 </header>
-<section id="aviso-download" class="aviso-download" role="alert"><strong data-i18n="aviso_titulo">⚠ Downloads temporariamente indisponíveis</strong><p data-i18n="aviso_texto">Os downloads do NyxCord estão temporariamente indisponíveis enquanto fazemos uma investigação. Não baixe nem use a versão v0.12.1 até segunda ordem. Aguarde um novo aviso oficial.</p></section>
 <main>
   <section id="inicio" class="hero">
     <div class="hero-texto">
@@ -26,7 +25,7 @@
       <h1 data-i18n-html="titulo_hero">Um Discord<br>com a <em>sua cara.</em></h1>
       <p class="hero-sub" data-i18n="sub_hero">Cliente Discord nativo escrito em Rust. Leve, rápido e personalizável até o último canto — temas, layouts e guias, numa interface que não parece com nenhuma outra.</p>
       <div class="hero-botoes">
-        <a class="link-seta desativado" href="#aviso-download" aria-disabled="true"><span data-i18n="baixar">Downloads indisponíveis</span> <span>!</span></a>
+        <a class="link-seta" href="https://github.com/dovalexyz/NyxCord/releases/latest/download/NyxCord-Setup.exe"><span data-i18n="baixar">Baixar o NyxCord</span> <span>↓</span></a>
         <a class="link-seta" href="#funcoes"><span data-i18n="ver_funcoes">Ver as funções</span> <span>→</span></a>
       </div>
     </div>
@@ -83,20 +82,22 @@
     <div class="painel">
       <div>
         <p class="rotulo" data-i18n="rot_download">3 — Download</p>
-        <h2 data-i18n="tit_download">⚠ Downloads temporariamente indisponíveis</h2>
-        <p data-i18n="p_download">Os downloads do NyxCord estão temporariamente indisponíveis enquanto fazemos uma investigação. Não baixe nem use a versão v0.12.1 até segunda ordem. Aguarde um novo aviso oficial.</p>
-        <p class="nota" data-i18n="nota_download">Downloads indisponíveis: v0.12.1.</p>
+        <h2 data-i18n="tit_download">Baixe pelo GitHub.</h2>
+        <p data-i18n="p_download">O NyxCord é gratuito e o código fica no GitHub. Baixe por lá, acompanhe as novidades e, se curtir, deixa uma estrela.</p>
+        <p class="nota" data-i18n="nota_download">Projeto gratuito, sem venda dentro do app. Comprar Nitro é sempre no site oficial do Discord.</p>
       </div>
-      <a class="link-seta desativado" href="#aviso-download" aria-disabled="true"><span data-i18n="baixar">Downloads indisponíveis</span> <span>!</span></a>
+      <a class="link-seta" href="https://github.com/dovalexyz/NyxCord" target="_blank" rel="noopener"><span data-i18n="acessar">Acessar</span> <span>→</span></a>
     </div>
     <div class="painel">
       <div>
         <p class="rotulo" data-i18n="rot_download_direto">3.1 — Download</p>
-        <h2 data-i18n="tit_download_direto">⚠ Downloads temporariamente indisponíveis</h2>
-        <p data-i18n="p_download_direto">Os downloads do NyxCord estão temporariamente indisponíveis enquanto fazemos uma investigação. Não baixe nem use a versão v0.12.1 até segunda ordem. Aguarde um novo aviso oficial.</p>
-        <p class="nota" data-i18n="nota_download_direto">Downloads indisponíveis: v0.12.1.</p>
+        <h2 data-i18n="tit_download_direto">Baixe direto.</h2>
+        <p data-i18n="p_download_direto">Um clique e o instalador da última versão do NyxCord baixa direto pro seu PC, sem passar por página nenhuma.</p>
+        <p class="nota" data-i18n="nota_download_direto">Versão atual: v0.12.1 — sempre a mais recente, direto da release oficial.</p>
+        <p class="nota" data-i18n="nota_manual">Quem já usa uma versão antiga precisa instalar a v0.12.1 manualmente uma única vez, pelo instalador acima. Depois disso, a atualização automática volta a funcionar normalmente.</p>
+        <p class="nota" data-i18n="nota_risco">⚠ O NyxCord é um cliente não oficial, sem afiliação com o Discord Inc. Usar um cliente não oficial pode violar os Termos do Discord e colocar sua conta em risco. Use por sua conta e risco.</p>
       </div>
-      <a class="link-seta desativado" href="#aviso-download" aria-disabled="true"><span data-i18n="baixar_direto">Downloads indisponíveis</span> <span>!</span></a>
+      <a class="link-seta" href="https://github.com/dovalexyz/NyxCord/releases/latest/download/NyxCord-Setup.exe"><span data-i18n="baixar_direto">Baixar direto v0.12.1</span> <span>↓</span></a>
     </div>
   </section>
 
@@ -119,7 +120,7 @@
   <button class="lightbox-fechar" id="lightbox-fechar" type="button" aria-label="Fechar">✕</button>
   <figure class="lightbox-figura"><img id="lightbox-img" src="" alt=""><figcaption id="lightbox-legenda"></figcaption></figure>
 </div>
-<script src="i18n.js?v=aviso1"></script>
+<script src="i18n.js?v=0121fix"></script>
 <script src="script.js?v=pro6"></script>
 </body>
 </html>
