@@ -89,3 +89,12 @@
   lb.addEventListener('click',function(ev){ if(ev.target===lb) fecharLb(); });
   document.addEventListener('keydown',function(ev){ if(ev.key==='Escape'&&!lb.hidden) fecharLb(); });
 })();
+
+// Versão atual dinâmica: lê a release mais recente do GitHub (fallback: texto já no HTML)
+(function(){
+  var el=document.getElementById('versao-atual'); if(!el||!window.fetch) return;
+  fetch('https://api.github.com/repos/dovalexyz/NyxCord/releases/latest')
+    .then(function(r){return r.ok?r.json():null;})
+    .then(function(d){ if(d&&d.tag_name) el.textContent=d.tag_name; })
+    .catch(function(){});
+})();
